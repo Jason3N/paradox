@@ -4,6 +4,8 @@ the classic two pointer framework, raising two fingers and then sliding them bac
 
 ```
     int l = 0, r = 0;
+    // OR 
+    int l = 0, r = arr.size() - 1;
     while(cond) {
         ...do something...
     }
