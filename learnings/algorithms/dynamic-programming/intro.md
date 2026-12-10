@@ -43,4 +43,4 @@ then, we go to house 4, we see that at that point, we do max of either the previ
 
 # overlapping subproblems
 
-tldr: the same subproblems are solved repeatedly, which as
+tldr: the same subproblems are solved repeatedly, which menas you should ask yourself, am i recalculating the same answers? such as in climbing stairs which is a classic dp problem

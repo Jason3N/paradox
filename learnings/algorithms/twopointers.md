@@ -42,3 +42,6 @@ so, you know to start on opposite-ends.. now what? well, we know that the proble
 let F denote a function that represents the possible water level at that level such that X reprents the index of the array such that we have F(X) = min(L, R) - H[X]
 
 the reasoning behind this is because of the fact that fi we look at the two pointers on the left and right of the first basin, we can see that we calculate the water not by the right-most rectangle of 2, but of the left-most rectangle of 1. 
+
+
+# KEY-WORDS TO LOOK FOR
